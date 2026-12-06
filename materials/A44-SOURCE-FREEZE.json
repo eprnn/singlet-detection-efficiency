@@ -1,0 +1,18 @@
+{
+ "source": "Hrga, Klep, Povh, Certifying Optimality of Bell Inequality Violations, SIAM J. Optim. DOI 10.1137/22M1473340, section 6.1 (rewritten A2-A89 from Ito/Imai/Avis 2006); https://github.com/HrgaT/Bell_inequality_data/blob/master/A44.txt",
+ "source_sha256": "b741fe2948eacdd438bd3df8fe75ea64fd979ebfa66a19974dcb69f65ab82d98",
+ "convention": "raw f in source is minimized; I=-f, selected bit=1 iff physical + click on each side, Bob no-click maps to 0; no postselection",
+ "raw_f": {
+  "constant": 0,
+  "alice": [0,1,1,0,0],
+  "bob": [1,0,0,2,1],
+  "joint": [[-1,1,1,1,-1],[1,-1,0,-1,-1],[-1,0,-1,-1,0],[0,1,0,-1,0],[0,0,1,-1,0]]
+ },
+ "claimed_local_upper_I_before_control": 0,
+ "eta": "3261/5000",
+ "I3322_control_source": "Brunner, Gisin, Scarani, Simon arXiv:quant-ph/0702130v2 Eq. (2),(4),(5), p.2; physical singlet after complementing all Bob scored bits so no-click maps to 0; controlled I'=-1+P(A1)+P(B1)-sum(C_original P_AB)",
+ "I3322_control_C_original": [[1,1,1],[1,1,-1],[1,-1,0]],
+ "I3322_control_expected_score_at_eta": "-1/2+3*eta/4",
+ "I3322_control_directions": "A=B=( (sqrt(3)/2,1/2,0), (sqrt(3)/2,-1/2,0), (0,1,0) ); all mutual relevant dot products rational",
+ "numerical": {"starts":256,"seeds":"0..255","sweeps":1000,"dimensions":[2,3],"stereo_denominators":[1000,10000,100000]}
+}

@@ -1,0 +1,17 @@
+LOCAL: binary assignments 1024 | minimum of f by enumeration = 0 | by closed-form Bob response = 0 | saturating assignments: 93
+LOCAL: three-outcome deterministic strategies 59049 | minimum of f after binning = 0
+DIRECTIONS: all ten squared norms exactly 1: True | all coordinates rational: True
+QUANTUM: sum_ij C_ij x_i.y_j = S ~ 10.134693327721576
+QUANTUM: f(0) = 1 | slope df/d eta ~ -1.533673331930394 | slope negative: True
+QUANTUM: f at eta = 3261/5000 ~ -2.617470850029e-04 | strictly negative: True
+QUANTUM: f(3261/5000) exact = -68348743417225877049313559122571110843279167501839371403 / 261125136948347577320020039529255531321862912840511787115000
+ZERO: eta0 = -f(0)/slope ~ 0.652029333222693 | eta0 < 3261/5000: True | margin 3261/5000 - eta0 ~ 1.706668e-04
+ZERO: eta0 numerator has 57 digits, denominator 57 digits
+ZERO: eta0 compared with 0.6520 and 0.6521: eta0 > 163/250: True | eta0 < 6521/10000: True
+  f at eta = 13/20 ~ 3.112334e-03
+  f at eta = 2/3 ~ -2.244889e-02
+  f at eta = 1 ~ -5.336733e-01
+CONTROL CH: local minimum 0 0 | zero efficiency ~ 0.707106828 (1/sqrt 2 = 0.707106781...) | at or above 1/sqrt2: True
+CONTROL uncorrelated outcomes at eta = 1: f = 2 (must be >= 0)
+CONTROL swapped Bob directions 1 and 2: f at eta = 3261/5000 ~ 1.287203 (expected not negative)
+TIME: 0.24 s | python 3.14.10
